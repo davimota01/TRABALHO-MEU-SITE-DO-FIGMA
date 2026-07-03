@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Davi Grifes - Produto</title>
+    <link rel="stylesheet" href="produto.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <div id="procurar">
+                <span>O que deseja procurar?</span>
+                <span class="lupa">🔍</span>
+            </div>
+
+            <div class="header-logo">
+                <img id="imagem-cabeçalho" src="IMAGENS/DAVI GRIFES.png" alt="Davi Grifes">
+            </div>
+
+            <div class="header-links">
+                <div class="link-item">
+                    <span class="texto-pequeno">Precisa de Ajuda?</span>
+                    <span class="texto-negrito">Atendimento</span>
+                </div>
+                <div class="link-item">
+                    <span class="texto-pequeno">Minha Conta</span>
+                    <span class="texto-negrito">Acessar</span>
+                </div>
+                <div class="link-item-carrinho">
+                    <span>🛒</span>
+                    <span class="badge">1</span>
+                </div>
+            </div>
+        </div>
+
+        <nav class="header-nav">
+            <a href="index.html" class="nav-link">Camisetas & Polos</a>
+            <a href="calcasjeans.html" class="nav-link">Calças & Jeans</a>
+            <a href="calcados.html" class="nav-link">Calçados</a>
+        </nav>
+    </header>
+
+    <table class="conteudo">
+        <tr>
+            <td class="esquerda">
+                <table class="bloco-fotos">
+                    <tr>
+                        <td class="lista-mini">
+                            <img class="mini" src="IMAGENS/polo1.png" alt="Polo">
+                            <img class="mini" src="IMAGENS/polo2.png" alt="Polo">
+                            <img class="mini" src="IMAGENS/polo3.png" alt="Polo">
+                            <img class="mini" src="IMAGENS/camiseta1.png" alt="Camiseta">
+                        </td>
+                        <td class="foto-grande">
+                            <div class="box-foto">
+                                <img class="principal" src="IMAGENS/polo1.png" alt="Produto">
+                                <div class="desconto">7% OFF</div>
+                                <div class="botoes-foto">
+                                    <span class="btn-acao">🔗</span>
+                                    <span class="btn-acao">❤️</span>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+
+                <div class="vitrine-baixo">
+                    <h3>PRODUTOS EM DESTAQUE PARA VOCÊ</h3>
+                    <div class="lista-destaques">
+                        <span class="seta">&lt;</span>
+                        
+                        <div class="card-destaque">
+                            <img src="IMAGENS/polo2.png" alt="Destaque">
+                            <h4>Polo Manga Curta Lisa Piquet</h4>
+                            <p class="p-parcela">10 x R$ 49,99</p>
+                            <span class="p-total">R$ 499,90</span>
+                            <div class="bt-ver">VER MAIS</div>
+                        </div>
+
+                        <div class="card-destaque">
+                            <img src="IMAGENS/polo3.png" alt="Destaque">
+                            <h4>Polo Bicada Oxford Lisa</h4>
+                            <p class="p-parcela">10 x R$ 59,99</p>
+                            <span class="p-total">R$ 599,90</span>
+                            <div class="bt-ver">VER MAIS</div>
+                        </div>
+
+                        <div class="card-destaque">
+                            <img src="IMAGENS/camiseta1.png" alt="Destaque">
+                            <h4>Camiseta Algodão Egípcio Premium</h4>
+                            <p class="p-parcela">10 x R$ 39,99</p>
+                            <span class="p-total">R$ 399,90</span>
+                            <div class="bt-ver">VER MAIS</div>
+                        </div>
+
+                        <div class="card-destaque">
+                            <img src="IMAGENS/camiseta2.png" alt="Destaque">
+                            <h4>Camiseta Casual Classic Collection</h4>
+                            <p class="p-parcela">10 x R$ 39,99</p>
+                            <span class="p-total">R$ 399,90</span>
+                            <div class="bt-ver">VER MAIS</div>
+                        </div>
+
+                        <span class="seta">&gt;</span>
+                    </div>
+                </div>
+            </td>
+
+            <td class="direita">
+                <div class="carrinho">
+                    <div class="carrinho-topo">
+                        <span>🛍️ MEU CARRINHO</span>
+                    </div>
+
+                    <div class="barra-frete">
+                        <div class="txt-frete">PARABÉNS, VOCÊ GANHOU <strong>FRETE GRÁTIS!</strong></div>
+                        <div class="bg-barra">
+                            <div class="progresso-barra"></div>
+                        </div>
+                    </div>
+
+                    <div class="lista-itens">
+                        <table class="item-linha">
+                            <tr>
+                                <td class="item-img-td">
+                                    <img class="img-cart" src="IMAGENS/polo1.png" alt="Item">
+                                </td>
+                                <td class="item-info-td">
+                                    <div class="nome-prod">Polo Pima Special Gola Retilinea Importada</div>
+                                    <div class="detalhe-prod">Cor: <strong>BRANCO</strong></div>
+                                    <div class="detalhe-prod">Tamanho: <strong>P</strong></div>
+                                    <div class="preco-prod">R$ 599,90</div>
+                                </td>
+                                <td class="item-del-td">
+                                    <span class="lixeira">🗑️</span>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <div class="presente-box">
+                        <input type="checkbox" id="presente">
+                        <label for="presente">Embalagem para presente</label>
+                        
+                        <div class="qtd-box">
+                            <span class="mudar-qtd">-</span>
+                            <span class="valor-qtd">1</span>
+                            <span class="mudar-qtd">+</span>
+                        </div>
+                    </div>
+
+                    <div class="total-box">
+                        <table class="tabela-valores">
+                            <tr>
+                                <td class="txt-tot">Total:</td>
+                                <td class="num-tot">R$ 599,90</td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="parcelamento">
+                                    em até 10x de R$ 59,99 sem juros<br>
+                                    ou R$ 581,90 com desconto de 3% no PIX
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <button class="btn-fechar">FINALIZAR COMPRA</button>
+                </div>
+            </td>
+        </tr>
+    </table>
+
+    <footer class="mini-footer">
+        <div class="footer-grid">
+            <div class="footer-box">
+                <h4>ATENDIMENTO</h4>
+                <span>(31) 4002-8922</span>
+                <span>atendimento@davifrifes.com.br</span>
+            </div>
+            <div class="footer-box">
+                <h4>HORÁRIO</h4>
+                <span>Seg a Sex: 09h às 18h</span>
+                <span>Sábado: 09h às 13h</span>
+            </div>
+            <div class="footer-box">
+                <h4>PAGAMENTO</h4>
+                <span>Até 10x sem juros</span>
+                <strong>VISA | MASTER | PIX</strong>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Davi Grifes LTDA. CNPJ: 12.345.678/0001-99</p>
+        </div>
+    </footer>
+
+</body>
+</html>
